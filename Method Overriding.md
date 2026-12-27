@@ -15,6 +15,26 @@ To write a Python program that demonstrates class inheritance by creating a pare
 
 ## 💻 PROGRAM:
 
+```python
+class Fish:
+    def type(self):
+        print("fish")
+
+class Shark(Fish):
+    def type(self):
+        print("shark")
+
+obj_goldfish = Fish()
+obj_hammerhead = Shark()
+
+for fish in (obj_goldfish, obj_hammerhead):
+    fish.type()
+```
+
 ## OUTPUT
 
+![Question-5 Output](Question-5.png)
+
 ## RESULT
+
+Thus, the Python program was executed successfully and the output was verified.
